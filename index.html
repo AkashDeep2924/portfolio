@@ -1,323 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akash Deep | Quality Assurance Engineer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akash Deep | QA Automation Engineer, AI tooling</title>
+<meta name="description" content="Akash Deep builds AI-assisted test automation with Python, Java and Claude Code. QA Engineer II at CData Software, Bengaluru.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">Akash<span>Deep</span></a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main"><a class="logo" href="#main">akash<b>.deep</b></a><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main">
+<section class="hero">
+<div>
+<p class="eyebrow">QA Automation × AI × Software engineering</p>
+<h1>I build <em>AI-assisted</em> test automation for data drivers.</h1>
+<p class="lead">I'm Akash Deep, QA Engineer II at CData Software in Bengaluru. I write Python and Java tooling around Claude Code that generates SQL tests, runs them through JDBC drivers and asks for proof before anything counts as a pass.</p>
+<p class="actions"><a class="btn solid" href="#work">See the projects</a><a class="btn" href="mailto:akashdeep292402@gmail.com">Email me</a><a class="btn" id="cv" href="Akash_Deep_Resume.pdf" hidden>Resume (PDF)</a></p>
+</div>
+<figure class="term">
+<div class="bar"><i></i><i></i><i></i><span>test-run</span></div>
+<ol id="log">
+<li><b>$</b> run select suite</li>
+<li>reading table schema</li>
+<li>generating SQL cases</li>
+<li>executing through JDBC driver</li>
+<li>comparing with captured HTTP traffic</li>
+<li class="ok">PASS: rows match the source</li>
+<li class="bad">BUG: filter not pushed to server</li>
+<li class="warn">NEEDS MORE INFO: no proof yet</li>
+</ol>
+<figcaption>Illustrative run, not real output</figcaption>
+</figure>
+</section>
+<ul class="stats">
+<li><b>3.5+</b>years at CData</li>
+<li><b>2</b>AI QA toolkits</li>
+<li><b>27</b>skill workflows</li>
+<li><b>20</b>agent prompt templates</li>
+</ul>
 
-    <section class="hero">
-        <div class="hero-content">
-            <span class="hero-tag">Quality Assurance Engineer</span>
-            <h1>Akash Deep</h1>
-            <p class="hero-subtitle">SDET-focused QA Engineer with 3+ years of experience in SQL, API, and JDBC driver testing. Proficient in Java and automation, with expertise in REST/SOAP/GraphQL validation and API-level debugging. Leveraging AI-driven automation frameworks and Agentic AI for dynamic query generation and API validation, improving test coverage and efficiency.  </p>
-            <div class="hero-location">
-                <i class="fas fa-map-marker-alt"></i>
-                <span>Bengaluru, Karnataka, India</span>
-            </div>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-outline">Get in Touch</a>
-            </div>
-            <div class="hero-social">
-                <a href="https://linkedin.com/in/akash-deep-7a35981a0" target="_blank" class="social-link">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/AkashDeep2924" target="_blank" class="social-link">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="mailto:akashdeep292402@gmail.com" class="social-link">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="code-block">
-                <div class="code-header">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
-                </div>
-                <pre><code><span class="keyword">class</span> <span class="class-name">QAEngineer</span>:
-    <span class="keyword">def</span> <span class="function">__init__</span>(self):
-        self.name = <span class="string">"Akash Deep"</span>
-        self.role = <span class="string">"Quality Assurance Engineer"</span>
-        self.company = <span class="string">"CData Software"</span>
-        self.location = <span class="string">"Bengaluru, India"</span>
+<section id="work">
+<h2>Projects</h2>
+<p class="sub">Two toolkits that run from inside Claude Code. Source is private, and I can walk through it in an interview.</p>
+<article class="card project">
+<p class="tag">01 / API Profile drivers</p>
+<h3>API Profile QA Automation</h3>
+<p>Slash commands run structured suites against a JDBC driver, check results against the source system and write an Excel report.</p>
+<ol class="flow"><li>Slash command</li><li>Python runner</li><li>JDBC driver</li><li>Smart Proxy and logs</li><li>Excel and Word report</li></ol>
+<ul class="two">
+<li>9 core Python scripts (about 2,820 lines), 15 skill workflows, 20 agent prompt templates</li>
+<li>Suites for CRUD, stored procedures, pagination, required properties and RSD schemas</li>
+<li>XML reader that strips RSD comments and blank lines to keep prompts small</li>
+<li>Parallel multi-table runs, with rules that stop agents editing core scripts</li>
+</ul>
+<p class="chips"><span>Python</span><span>Java/JDBC</span><span>JPype1</span><span>Claude Code</span><span>openpyxl</span><span>python-docx</span></p>
+</article>
+<article class="card project">
+<p class="tag">02 / JDBC drivers</p>
+<h3>AI Task Helper</h3>
+<p>A QA toolkit for JDBC drivers covering everyday suites and the job of reproducing a Jira bug on an old build and verifying the fix on a new one.</p>
+<ol class="flow"><li>Pick a task</li><li>Generate SQL</li><li>Run on a JAR build</li><li>Verify at source</li><li>Pass, Bug or Skip</li></ol>
+<ul class="two">
+<li>12 skill workflows and 8 Python files (about 2,060 lines)</li>
+<li>SELECT, writes and upsert, eight kinds of join, pagination, connection properties</li>
+<li>Every row needs proof; tables over 5,000 rows are checked in slices</li>
+<li>Batch runner records partial failures; proxy client keeps parallel sessions apart</li>
+</ul>
+<p class="chips"><span>Python</span><span>Java/JDBC</span><span>JayDeBeApi</span><span>Claude Code</span><span>PowerShell</span><span>Smart Proxy</span></p>
+</article>
+</section>
 
-    <span class="keyword">def</span> <span class="function">test</span>(self, solution):
-        <span class="keyword">return</span> f<span class="string">"Testing {solution} for quality"</span>
+<section id="experience">
+<h2>Experience</h2>
+<article class="job">
+<p class="when">Jan 2024 – now</p>
+<div><h3>Quality Assurance Engineer II · CData Software</h3>
+<ul>
+<li>Run day-to-day QA for ODBC, JDBC and API Profile drivers: release planning, task allocation, helping junior engineers debug, reporting risks.</li>
+<li>Build Python and Java automation with Claude Code workflows that generate SQL and API tests and check them against live source systems.</li>
+<li>Test SQL behaviour, REST API traffic and OAuth, Azure AD and SSO flows.</li>
+<li>File Jira bugs with repro steps and root-cause notes, verify fixes and sometimes contribute patches.</li>
+</ul></div>
+</article>
+<article class="job">
+<p class="when">Apr – Dec 2023</p>
+<div><h3>Associate Software Engineer · CData Software</h3>
+<ul><li>Supported customers with drivers and CData Sync ETL/ELT jobs: setup, authentication, connectivity and slow queries.</li></ul></div>
+</article>
+</section>
 
-    <span class="keyword">def</span> <span class="function">specializes_in</span>(self):
-        <span class="keyword">return</span> [<span class="string">"API Testing"</span>, <span class="string">"Database Testing"</span>,
-                  <span class="string">"Test Automation"</span>]
+<section id="stack">
+<h2>Stack</h2>
+<div class="bento">
+<div class="card wide"><h3>AI engineering</h3><p class="chips"><span>Claude Code skills</span><span>Multi-agent QA workflows</span><span>Prompt templates</span><span>LLM test generation</span><span>Output verification</span><span>Agent guardrails</span></p></div>
+<div class="card"><h3>Languages</h3><p class="chips"><span>Python</span><span>Java</span><span>SQL</span><span>PowerShell</span></p></div>
+<div class="card"><h3>Testing</h3><p class="chips"><span>REST APIs</span><span>SQL suites</span><span>CRUD</span><span>Regression</span><span>OAuth / SSO</span><span>Root-cause analysis</span></p></div>
+<div class="card wide"><h3>Libraries and tools</h3><p class="chips"><span>JayDeBeApi</span><span>JPype1</span><span>Postman</span><span>Fiddler</span><span>Smart Proxy</span><span>Jira</span><span>Git</span><span>IntelliJ IDEA</span><span>DbVisualizer</span><span>XML/RSD</span><span>CData Sync</span></p></div>
+</div>
+</section>
 
-qa = QAEngineer()
-qa.test(<span class="string">"data integration pipelines"</span>)</code></pre>
-            </div>
-        </div>
-    </section>
+<section>
+<h2>Recognition and education</h2>
+<div class="bento">
+<div class="card"><h3>SPOT Award</h3><p>Oct – Dec 2024, for improving the automation framework.</p></div>
+<div class="card"><h3>Learner of the Quarter</h3><p>Jan – Mar 2024, for picking up automation skills quickly.</p></div>
+<div class="card"><h3>B.Tech, Computer Science</h3><p>Chandigarh Engineering College, 2023. GPA 8.01 / 10.</p></div>
+<div class="card"><h3>Class 12 (PCM), CBSE</h3><p>Progressive Central School, 2019. 81.04%.</p></div>
+</div>
+</section>
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="lead">Quality Assurance Engineer with 3+ years of experience leading teams to maintain high product quality standards and ensure timely, reliable delivery of releases.</p>
-                    <p>Currently leading a cross-functional QA team at CData Software, specializing in testing ETL and data integration pipelines. I designed end-to-end test strategies that reduced production defects by 50% and collaborated with developers and product teams to ensure quality alignment and requirement clarity.</p>
-                    <p>I have developed and executed 1500+ test cases (manual + automated), achieving 98% coverage across SQL and API layers. By building AI-driven SQL and API test automation using LLMs and prompt-driven validation, I reduced manual effort by more than 70%. My root cause analysis on 500+ reported defects reduced defect leakage by 90% and accelerated release cycles.</p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <span class="stat-number">3+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number">1500+</span>
-                        <span class="stat-label">Test Cases Executed</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number">98%</span>
-                        <span class="stat-label">Test Coverage</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-number">500+</span>
-                        <span class="stat-label">Bugs Reported</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section">
-        <div class="container">
-            <h2 class="section-title">Skills & Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">Python</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-vial"></i> Testing Tools</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">TestNG</span>
-                        <span class="skill-tag">REST Assured</span>
-                        <span class="skill-tag">Selenium</span>
-                        <span class="skill-tag">Postman</span>
-                        <span class="skill-tag">Jira</span>
-                        <span class="skill-tag">Fiddler</span>
-                        <span class="skill-tag">Git</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Databases</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">JDBC</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-clipboard-check"></i> Testing Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">API Testing</span>
-                        <span class="skill-tag">Test Design</span>
-                        <span class="skill-tag">Automation Testing</span>
-                        <span class="skill-tag">Regression Testing</span>
-                        <span class="skill-tag">Data Validation</span>
-                        <span class="skill-tag">ETL Testing</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-robot"></i> AI & LLM Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">LLM-based Automation</span>
-                        <span class="skill-tag">Prompt Engineering</span>
-                        <span class="skill-tag">Agentic AI</span>
-                        <span class="skill-tag">AI-driven Test Generation</span>
-                        <span class="skill-tag">Dynamic Query Generation</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Work Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Jan 2024 - Present</span>
-                        <h3>Quality Assurance Engineer</h3>
-                        <h4 class="company">CData Software India</h4>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</p>
-                        <ul class="timeline-points">
-                            <li>Leading a team to maintain high product quality standards and ensure timely, reliable delivery of releases.</li>
-                            <li>Designed end-to-end test strategies for ETL/data pipelines, reducing production defects by 90%.</li>
-                            <li>Developed and executed 1500+ test cases (manual +automated), achieving 98% coverage across SQL and API layers.</li>
-                            <li>Built AI-driven SQL and API test automation using LLMs and prompt-driven validation, reducing manual effort by more than 70%.</li>
-                            <li>Reported 500+ defects with root cause analysis, reducing defect leakage by 90% and accelerating release cycles.</li>
-                            <li>Collaborated with developers and product teams to ensure quality alignment and requirement clarity.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Apr 2023 - Dec 2023</span>
-                        <h3>Technical Support Engineer</h3>
-                        <h4 class="company">CData Software India</h4>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</p>
-                        <ul class="timeline-points">
-                            <li>Gained deep expertise in data integration and ETL workflows, optimizing performance and efficiency</li>
-                            <li>Specialized in CData Sync for enhanced ELT/ETL data management solutions</li>
-                            <li>Strengthened skills in troubleshooting, configuration, and performance tuning of data integration tools</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>JDBC Automation Tool</h3>
-                    <p>Built an AI-driven JDBC automation framework for validating CRUD operations, generating dynamic SQL queries, and verifying underlying API interactions using metadata-driven data type
-detection. Leveraged LLM-based automation and prompt-driven validation to generate intelligent test scenarios, optimize query coverage, and validate API responses. Integrated detailed logging and analysis of SQL execution and HTTP API requests/responses.</p>
-                    <p class="project-impact">Reduced debugging time for QA team by 70%</p>
-                    <div class="project-tags">
-                        <span>Java</span>
-                        <span>JDBC</span>
-                        <span>Test Automation</span>
-                        <span>SQL</span>
-                        <span>Agentic AI</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-leaf"></i>
-                    </div>
-                    <h3>Smart Agricultural System</h3>
-                    <p>Developed a project aimed at predicting the most suitable crop for cultivation based on soil composition, climate conditions, and temperature variations.</p>
-                    <p class="project-impact">Implemented multiple linear regression models in Python</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Machine Learning</span>
-                        <span>Data Analysis</span>
-                        <span>Linear Regression</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="education" class="section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-content">
-                <div class="education-main">
-                    <div class="education-card">
-                        <i class="fas fa-graduation-cap"></i>
-                        <div class="education-info">
-                            <h3>B.Tech in Computer Science Engineering</h3>
-                            <p class="education-school">Chandigarh Engineering College</p>
-                            <span class="education-year">Jul 2019 - Jun 2023 | 8.01 CGPA</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="certifications">
-                    <h3><i class="fas fa-award"></i> Achievements</h3>
-                    <ul class="cert-list">
-                        <li><strong>Learner of the Quarter</strong> (Jan 2024 - Mar 2024) - Recognized for fast learning and automation skill development</li>
-                        <li><strong>SPOT Award</strong> (Oct 2024 - Dec 2024) - For automation framework improvement reducing manual effort by 50%</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="class12" class="section">
-        <div class="container">
-            <div class="education-content">
-                <div class="education-main">
-                    <div class="education-card">
-                        <i class="fas fa-school"></i>
-                        <div class="education-info">
-                            <h3>Class 12th (PCM)</h3>
-                            <p class="education-school">Progressive Central High School</p>
-                            <span class="education-year">Apr 2018 - Mar 2019 | 81.04%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-subtitle">Let's connect and build something amazing together</p>
-            <div class="contact-cards">
-                <a href="mailto:akashdeep292402@gmail.com" class="contact-card">
-                    <i class="fas fa-envelope"></i>
-                    <span>akashdeep292402@gmail.com</span>
-                </a>
-                <a href="tel:+917646034249" class="contact-card">
-                    <i class="fas fa-phone"></i>
-                    <span>+91 7646034249</span>
-                </a>
-                <a href="https://linkedin.com/in/akash-deep-7a35981a0" target="_blank" class="contact-card">
-                    <i class="fab fa-linkedin"></i>
-                    <span>linkedin.com/in/akash-deep-7a35981a0</span>
-                </a>
-                <a href="https://github.com/AkashDeep2924" target="_blank" class="contact-card">
-                    <i class="fab fa-github"></i>
-                    <span>github.com/AkashDeep2924</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <p>Built with <i class="fas fa-heart"></i> by Akash Deep</p>
-    </footer>
-
-    <script src="script.js"></script>
+<section id="contact" class="contact">
+<h2>Hiring for QA automation or AI tooling?</h2>
+<p class="sub">I'm open to SDET, QA automation and AI engineering roles.</p>
+<p class="actions"><a class="btn solid" href="mailto:akashdeep292402@gmail.com">akashdeep292402@gmail.com</a><a class="btn" href="https://linkedin.com/in/akash-deep-7a35981a0">LinkedIn</a><a class="btn" href="https://github.com/AkashDeep2924">GitHub</a></p>
+</section>
+</main>
+<footer>Akash Deep · Bengaluru</footer>
+<script src="script.js"></script>
 </body>
 </html>
