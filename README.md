@@ -16,8 +16,8 @@ QA Automation Engineer working with AI and test tooling.
 | `index.html` | Content |
 | `style.css` | Themes and layout |
 | `script.js` | Theme, menu, tabs and animations |
-| `photo.jpg` | Portrait |
-| `resume.pdf` | Latest resume |
+| `MyImage11.jpg` | Portrait |
+| `Akash_Deep_AI_SDET_Resume.pdf` | Latest resume |
 
 ## Run locally
     python -m http.server
