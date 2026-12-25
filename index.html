@@ -1,124 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Akash Deep | QA Automation Engineer, AI tooling</title>
-<meta name="description" content="Akash Deep builds AI-assisted test automation with Python, Java and Claude Code. QA Engineer II at CData Software, Bengaluru.">
+<title>Akash Deep — QA Automation Engineer building with AI</title>
+<meta name="description" content="Akash Deep is a QA Automation Engineer in Bengaluru who builds LLM-assisted testing tools with Claude Code, Python and Java.">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main"><a class="logo" href="#main">akash<b>.deep</b></a><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#contact">Contact</a></div></nav></header>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#top">AD<span>/</span>akash deep</a>
+<div id="menu"><a href="#focus">Focus</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#toolbox">Toolbox</a><a href="#contact">Contact</a></div>
+<button id="theme" class="icon" type="button" aria-label="Switch to light theme">☀</button>
+<button id="burger" class="icon" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</nav>
+</header>
 <main id="main">
-<section class="hero">
+<section class="hero wrap" id="top">
 <div>
-<p class="eyebrow">QA Automation × AI × Software engineering</p>
-<h1>I build <em>AI-assisted</em> test automation for data drivers.</h1>
-<p class="lead">I'm Akash Deep, QA Engineer II at CData Software in Bengaluru. I write Python and Java tooling around Claude Code that generates SQL tests, runs them through JDBC drivers and asks for proof before anything counts as a pass.</p>
-<p class="actions"><a class="btn solid" href="#work">See the projects</a><a class="btn" href="mailto:akashdeep292402@gmail.com">Email me</a><a class="btn" id="cv" href="Akash_Deep_Resume.pdf" hidden>Resume (PDF)</a></p>
+<p class="kicker">QA Automation Engineer · AI tooling · Software</p>
+<h1>I teach test automation to <mark>ask for proof.</mark></h1>
+<p class="lead">I'm Akash. At CData Software I test ODBC, JDBC and API Profile drivers, and I build LLM-assisted tools in Claude Code, Python and Java that plan tests, run them and check the evidence.</p>
+<p class="actions"><a class="btn solid" href="#work">Explore my projects</a><a class="btn cv" href="resume.pdf" download="Akash_Deep_Resume.pdf">Download resume ↓</a></p>
 </div>
-<figure class="term">
-<div class="bar"><i></i><i></i><i></i><span>test-run</span></div>
-<ol id="log">
-<li><b>$</b> run select suite</li>
-<li>reading table schema</li>
-<li>generating SQL cases</li>
-<li>executing through JDBC driver</li>
-<li>comparing with captured HTTP traffic</li>
-<li class="ok">PASS: rows match the source</li>
-<li class="bad">BUG: filter not pushed to server</li>
-<li class="warn">NEEDS MORE INFO: no proof yet</li>
-</ol>
-<figcaption>Illustrative run, not real output</figcaption>
+<figure class="portrait">
+<div class="frame"><b aria-hidden="true">AD</b><img id="photo" src="photo.jpg" width="800" height="1000" alt="Portrait of Akash Deep"></div>
+<figcaption><i></i> Bengaluru · Open to SDET and AI engineering roles</figcaption>
 </figure>
 </section>
-<ul class="stats">
-<li><b>3.5+</b>years at CData</li>
-<li><b>2</b>AI QA toolkits</li>
-<li><b>27</b>skill workflows</li>
-<li><b>20</b>agent prompt templates</li>
+
+<ul class="metrics wrap">
+<li><b>3.5+</b> years at CData</li>
+<li><b>2</b> QA toolkits</li>
+<li><b>27</b> skill workflows</li>
+<li><b>20</b> agent prompt templates</li>
 </ul>
 
-<section id="work">
-<h2>Projects</h2>
-<p class="sub">Two toolkits that run from inside Claude Code. Source is private, and I can walk through it in an interview.</p>
-<article class="card project">
-<p class="tag">01 / API Profile drivers</p>
-<h3>API Profile QA Automation</h3>
-<p>Slash commands run structured suites against a JDBC driver, check results against the source system and write an Excel report.</p>
-<ol class="flow"><li>Slash command</li><li>Python runner</li><li>JDBC driver</li><li>Smart Proxy and logs</li><li>Excel and Word report</li></ol>
-<ul class="two">
-<li>9 core Python scripts (about 2,820 lines), 15 skill workflows, 20 agent prompt templates</li>
-<li>Suites for CRUD, stored procedures, pagination, required properties and RSD schemas</li>
-<li>XML reader that strips RSD comments and blank lines to keep prompts small</li>
-<li>Parallel multi-table runs, with rules that stop agents editing core scripts</li>
-</ul>
-<p class="chips"><span>Python</span><span>Java/JDBC</span><span>JPype1</span><span>Claude Code</span><span>openpyxl</span><span>python-docx</span></p>
-</article>
-<article class="card project">
-<p class="tag">02 / JDBC drivers</p>
-<h3>AI Task Helper</h3>
-<p>A QA toolkit for JDBC drivers covering everyday suites and the job of reproducing a Jira bug on an old build and verifying the fix on a new one.</p>
-<ol class="flow"><li>Pick a task</li><li>Generate SQL</li><li>Run on a JAR build</li><li>Verify at source</li><li>Pass, Bug or Skip</li></ol>
-<ul class="two">
-<li>12 skill workflows and 8 Python files (about 2,060 lines)</li>
-<li>SELECT, writes and upsert, eight kinds of join, pagination, connection properties</li>
-<li>Every row needs proof; tables over 5,000 rows are checked in slices</li>
-<li>Batch runner records partial failures; proxy client keeps parallel sessions apart</li>
-</ul>
-<p class="chips"><span>Python</span><span>Java/JDBC</span><span>JayDeBeApi</span><span>Claude Code</span><span>PowerShell</span><span>Smart Proxy</span></p>
-</article>
-</section>
-
-<section id="experience">
-<h2>Experience</h2>
-<article class="job">
-<p class="when">Jan 2024 – now</p>
-<div><h3>Quality Assurance Engineer II · CData Software</h3>
-<ul>
-<li>Run day-to-day QA for ODBC, JDBC and API Profile drivers: release planning, task allocation, helping junior engineers debug, reporting risks.</li>
-<li>Build Python and Java automation with Claude Code workflows that generate SQL and API tests and check them against live source systems.</li>
-<li>Test SQL behaviour, REST API traffic and OAuth, Azure AD and SSO flows.</li>
-<li>File Jira bugs with repro steps and root-cause notes, verify fixes and sometimes contribute patches.</li>
-</ul></div>
-</article>
-<article class="job">
-<p class="when">Apr – Dec 2023</p>
-<div><h3>Associate Software Engineer · CData Software</h3>
-<ul><li>Supported customers with drivers and CData Sync ETL/ELT jobs: setup, authentication, connectivity and slow queries.</li></ul></div>
-</article>
-</section>
-
-<section id="stack">
-<h2>Stack</h2>
-<div class="bento">
-<div class="card wide"><h3>AI engineering</h3><p class="chips"><span>Claude Code skills</span><span>Multi-agent QA workflows</span><span>Prompt templates</span><span>LLM test generation</span><span>Output verification</span><span>Agent guardrails</span></p></div>
-<div class="card"><h3>Languages</h3><p class="chips"><span>Python</span><span>Java</span><span>SQL</span><span>PowerShell</span></p></div>
-<div class="card"><h3>Testing</h3><p class="chips"><span>REST APIs</span><span>SQL suites</span><span>CRUD</span><span>Regression</span><span>OAuth / SSO</span><span>Root-cause analysis</span></p></div>
-<div class="card wide"><h3>Libraries and tools</h3><p class="chips"><span>JayDeBeApi</span><span>JPype1</span><span>Postman</span><span>Fiddler</span><span>Smart Proxy</span><span>Jira</span><span>Git</span><span>IntelliJ IDEA</span><span>DbVisualizer</span><span>XML/RSD</span><span>CData Sync</span></p></div>
+<section class="wrap block" id="focus">
+<h2><small>01</small> Where I work</h2>
+<div class="pillars">
+<article><h3>LLM-powered automation</h3><p>Claude Code skills and prompt templates that generate SQL and API tests, with guardrails on what agents may change.</p></article>
+<article><h3>API and data testing</h3><p>CRUD, joins, pagination, stored procedures, request inspection and OAuth, Azure AD and SSO flows.</p></article>
+<article><h3>Intelligent QA tooling</h3><p>Evidence rules, verdicts that admit uncertainty and reports a reviewer can check line by line.</p></article>
+<article><h3>Engineering and debugging</h3><p>Python and Java helpers, driver logs, IntelliJ debugging, root-cause notes and the occasional patch.</p></article>
 </div>
 </section>
 
-<section>
-<h2>Recognition and education</h2>
-<div class="bento">
-<div class="card"><h3>SPOT Award</h3><p>Oct – Dec 2024, for improving the automation framework.</p></div>
-<div class="card"><h3>Learner of the Quarter</h3><p>Jan – Mar 2024, for picking up automation skills quickly.</p></div>
-<div class="card"><h3>B.Tech, Computer Science</h3><p>Chandigarh Engineering College, 2023. GPA 8.01 / 10.</p></div>
-<div class="card"><h3>Class 12 (PCM), CBSE</h3><p>Progressive Central School, 2019. 81.04%.</p></div>
+<section class="wrap block" id="work">
+<h2><small>02</small> Projects</h2>
+<p class="intro">Both run inside Claude Code against CData JDBC drivers. The source is private; I'm glad to walk through it.</p>
+
+<article class="case">
+<header><p class="kicker">API Profile drivers</p><h3>API Profile QA Automation</h3>
+<p>Runs structured test suites against an API Profile JDBC driver, compares results with the source system and produces Excel and Word reports.</p></header>
+<div class="tabs" role="tablist" aria-label="API Profile details">
+<button role="tab" id="a1" aria-controls="p1" aria-selected="true">Architecture</button>
+<button role="tab" id="a2" aria-controls="p2" aria-selected="false">Filter classifier</button>
+<button role="tab" id="a3" aria-controls="p3" aria-selected="false">What's in it</button>
+</div>
+<div role="tabpanel" id="p1" aria-labelledby="a1">
+<ol class="pipe">
+<li><b>Skill</b>Slash command loads strict, numbered steps</li>
+<li><b>Inventory</b>Driver tables are cross-checked with RSD files</li>
+<li><b>Execute</b>Python runner queries through JDBC; multiple tables run as parallel jobs</li>
+<li><b>Evidence</b>Smart Proxy requests and driver log, filtered to the provider's hosts</li>
+<li><b>Report</b>JSONL results become Excel and a Word review list</li>
+</ol>
+</div>
+<div role="tabpanel" id="p2" aria-labelledby="a2" hidden>
+<p>Before testing a filter, the tool works out from the schema where it should be applied. Pick a signal:</p>
+<div class="picks">
+<button type="button" aria-pressed="true" data-k="server_filter" data-v="Sent to the API as a query or header parameter, so the captured request must show it.">Filter attribute on a column</button>
+<button type="button" aria-pressed="false" data-k="path_param" data-v="A key that appears in the endpoint URL, so the server routes by it in the path.">Key inside the URL</button>
+<button type="button" aria-pressed="false" data-k="pseudo_filter" data-v="A special API parameter rather than a real data column.">Pseudo column</button>
+<button type="button" aria-pressed="false" data-k="response_only" data-v="No server-side signal, so filtering happens on the client.">No signal at all</button>
+</div>
+<output class="result" aria-live="polite"><code>server_filter</code><span>Sent to the API as a query or header parameter, so the captured request must show it.</span></output>
+</div>
+<div role="tabpanel" id="p3" aria-labelledby="a3" hidden>
+<ul><li>9 core Python scripts, about 2,820 lines</li><li>15 skill workflows and 20 agent prompt templates</li><li>Suites for CRUD, stored procedures, pagination, required properties and RSD validation</li><li>RSD reader that strips comments and blank lines to keep prompts small</li><li>Project rules that stop agents editing core scripts during a run</li></ul>
+</div>
+<p class="chips"><span>Claude Code</span><span>Python</span><span>Java/JDBC</span><span>JPype1</span><span>PowerShell</span><span>openpyxl</span><span>python-docx</span></p>
+</article>
+
+<article class="case">
+<header><p class="kicker">JDBC drivers</p><h3>AI Task Helper</h3>
+<p>A QA toolkit whose agent has to work like a careful tester: state the expected result first, verify it, then decide.</p></header>
+<div class="tabs" role="tablist" aria-label="AI Task Helper details">
+<button role="tab" id="b1" aria-controls="q1" aria-selected="true">Verification protocol</button>
+<button role="tab" id="b2" aria-controls="q2" aria-selected="false">Coverage</button>
+<button role="tab" id="b3" aria-controls="q3" aria-selected="false">Engineering</button>
+</div>
+<div role="tabpanel" id="q1" aria-labelledby="b1">
+<ol class="pipe">
+<li><b>Expect</b>Write down correct behaviour before running anything</li>
+<li><b>Verify</b>Check every returned value; "no error" is not a pass</li>
+<li><b>Investigate</b>Re-run, isolate, read requests and logs, check docs</li>
+<li><b>Classify</b>Driver bug, doc mismatch, API limit or test data</li>
+<li><b>Verdict</b>Pass, Bug or Needs More Info, with expected vs actual</li>
+</ol>
+</div>
+<div role="tabpanel" id="q2" aria-labelledby="b2" hidden>
+<ul><li>SELECT, INSERT, UPDATE, DELETE and UPSERT, verified at the source</li><li>Inner, left, right, full, cross, self, anti/semi and non-equi joins</li><li>Stored procedures, pagination and connection properties</li><li>Jira validation: reproduce on an older JAR, verify the fix on a newer one</li></ul>
+</div>
+<div role="tabpanel" id="q3" aria-labelledby="b3" hidden>
+<ul><li>12 skill workflows and 8 Python files, about 2,060 lines</li><li>Smart Proxy client that finds the admin port by itself and filters captures by time</li><li>Batch runner that records partial failures</li><li>Slice-based checks for tables over 5,000 rows</li></ul>
+</div>
+<p class="chips"><span>Claude Code</span><span>Python</span><span>Java/JDBC</span><span>JayDeBeApi</span><span>Smart Proxy REST API</span><span>PowerShell</span></p>
+</article>
+</section>
+
+<section class="wrap block" id="experience">
+<h2><small>03</small> Experience</h2>
+<article class="job"><p>Jan 2024 — Present</p><div><h3>Quality Assurance Engineer II</h3><h4>CData Software, Bengaluru</h4>
+<ul><li>Run day-to-day QA for ODBC, JDBC and API Profile drivers: plan releases, split work, help junior engineers debug and report risks.</li><li>Build Python and Java automation with Claude Code workflows that generate SQL and API tests and check them against live source systems.</li><li>Test REST API traffic, XML/RSD definitions and OAuth, Azure AD and SSO flows.</li><li>File Jira bugs with repro steps and root-cause notes, verify fixes and sometimes contribute patches.</li></ul></div></article>
+<article class="job"><p>Apr — Dec 2023</p><div><h3>Associate Software Engineer</h3><h4>CData Software, Bengaluru</h4>
+<ul><li>Supported customers with drivers and CData Sync ETL/ELT jobs: setup, authentication, connectivity and slow queries.</li></ul></div></article>
+</section>
+
+<section class="wrap block" id="toolbox">
+<h2><small>04</small> Toolbox</h2>
+<dl class="tools">
+<dt>AI</dt><dd>Claude Code skills · Multi-agent QA workflows · Prompt templates · LLM test generation · Output verification</dd>
+<dt>Testing</dt><dd>REST API testing · SQL test suites · Test automation frameworks · Regression · Test planning · Root-cause analysis</dd>
+<dt>Code</dt><dd>Python · Java · SQL · PowerShell · JayDeBeApi · JPype1</dd>
+<dt>Tools</dt><dd>Postman · Fiddler · CData Smart Proxy · Jira · Git · IntelliJ IDEA · DbVisualizer · CData Sync</dd>
+</dl>
+<div class="awards">
+<p><b>SPOT Award</b>Oct – Dec 2024 · automation framework improvement</p>
+<p><b>Learner of the Quarter</b>Jan – Mar 2024 · automation skill development</p>
+<p><b>B.Tech, Computer Science</b>Chandigarh Engineering College · 2023 · GPA 8.01/10</p>
+<p><b>Class 12 (PCM), CBSE</b>Progressive Central School · 2019 · 81.04%</p>
 </div>
 </section>
 
-<section id="contact" class="contact">
-<h2>Hiring for QA automation or AI tooling?</h2>
-<p class="sub">I'm open to SDET, QA automation and AI engineering roles.</p>
-<p class="actions"><a class="btn solid" href="mailto:akashdeep292402@gmail.com">akashdeep292402@gmail.com</a><a class="btn" href="https://linkedin.com/in/akash-deep-7a35981a0">LinkedIn</a><a class="btn" href="https://github.com/AkashDeep2924">GitHub</a></p>
+<section class="wrap block contact" id="contact">
+<h2>Let's talk about your test problem.</h2>
+<p class="actions"><a class="btn solid" href="mailto:akashdeep292402@gmail.com">akashdeep292402@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://linkedin.com/in/akash-deep-7a35981a0">LinkedIn</a><a class="btn" href="https://github.com/AkashDeep2924">GitHub</a><a class="btn cv" href="resume.pdf" download="Akash_Deep_Resume.pdf">Resume ↓</a></p>
 </section>
 </main>
-<footer>Akash Deep · Bengaluru</footer>
+<footer class="wrap">© Akash Deep · Built with HTML, CSS and JavaScript</footer>
 <script src="script.js"></script>
 </body>
 </html>
