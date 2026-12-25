@@ -63,7 +63,7 @@ const photo = $('#photo');
 const dropPhoto = () => photo.remove();
 photo.onerror = dropPhoto;
 if (photo.complete && !photo.naturalWidth) dropPhoto();
-fetch('resume.pdf', { method: 'HEAD' })
+fetch('Akash_Deep_AI_SDET_Resume.pdf', { method: 'HEAD' })
   .then(r => { if (!r.ok) $$('.cv').forEach(a => a.hidden = true); })
   .catch(() => {});
 
